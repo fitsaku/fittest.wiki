@@ -1,1 +1,3 @@
-Welcome to the fittest wiki!
+# Welcome to the fittest wiki!
+
+### あいうえおかきくけこ
